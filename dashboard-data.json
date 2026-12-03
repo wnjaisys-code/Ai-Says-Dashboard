@@ -45,7 +45,7 @@
     },
     {
       "name": "AI Tools & Websites",
-      "about": "Reels aur videos se mile AI tools, websites aur GitHub projects",
+      "about": "Learning/reference links about AI tools and websites. Not a free-tools whitelist: pricing, trial limits, credits and country access may change. Do not recommend a tool as free unless its permanent free core use is currently confirmed from an official pricing/terms source; label unverified entries clearly.",
       "short": "TOOLS",
       "icon": "tools"
     },
@@ -60,6 +60,12 @@
       "about": "Mukhtalif design kaamon ke liye alag alag GitHub Agent Skills; naam par click karke source repo aur caveats dekhein",
       "short": "SKILLS",
       "icon": "code"
+    },
+    {
+      "name": "Amazon & E-commerce Skills",
+      "about": "Amazon competitor research, listing optimization, product images and multi-store seller workflows",
+      "short": "ECOM SKILLS",
+      "icon": "economy"
     }
   ],
   "sources": [
@@ -93,9 +99,9 @@
       "by": "mukhtalif creators",
       "url": "",
       "added": "2026-11-21",
-      "note": "Yeh chat mein bheje gaye reels, videos aur posts ke links hain, Drive folder nahi. Zyada tar tools khud test nahi kiye gaye. Posts ke pure prompts notes/Prompts_pure_text.md mein hain. Doosron ki videos kaat kar post karne aur free movie sites mein copyright ka masla ho sakta hai. Added 3 verified startup-discovery sites from the Mehak Suri Facebook Reel: BetaList, TrustMRR, and Product Hunt. Caption promises five, but only these three could be identified; two remain unverified and were not guessed. Added the Facebook short-story/digital-product post as L-207 with verified Gumroad, Claude, and Grok links; ambiguous Muse and the unprovided comment-database link are held out. Added L-208 Inkling 2 Mini and L-209 LM Studio Bionic from user-shared YouTube video; official model, runtime, and app destinations checked. Noted video metadata’s future upload date and marked “free/unlimited/equivalent to Claude” as claims requiring caveats. Added L-210: practical reusable AI Skills workflow from Beyond Tahir’s video, cross-checked against Anthropic’s official Skills guide and the open Agent Skills standard; claims about earning/app-building are not treated as guarantees. Added L-211: six practical AI work habits and the two explicitly recommended interviews from latest Vaibhav Sisinty video; WhatsApp community link is creator-provided, access not tested. Video metadata date appears future relative to this update; “100x” phrasing marked promotional. Added L-212 with the 10 featured project categories and directly checked repo destinations/descriptions; Storytold was confirmed as an organization/collection. Safety, privacy, licensing, free-tier and source-date caveats noted. Added L-213 for named non-repository tools Monid and Zapier with official pages; video discusses VMs but names no specific VM product, so none guessed. Pricing, data quality, privacy and early-access caveats recorded. Deeply rechecked qM7dlXtgZwU with full auto-caption transcript (1,058 timed segments) after correction: Wispr Flow is indeed named at ~5:52 and ~8:34; OpenScribe is the repo; Parallels is the named VM at ~30:44; T3 Code/T3 Connect, Codex and Scarlet also discussed. Added L-214; linked/checked official/project destinations and noted privacy, alpha, license/ToS and price limits. Added L-215 after full transcript and three linked Drive guide reviews; captured 40+ directly linked tools/resources and flagged misleading/free-tier claims and a serious Telegram API-key exposure contradiction. Added L-216, a distinct usable creator-style video editing skill from a separate channel video; its entire linked skill file was inspected. Added an independent Freebuff desktop walkthrough to existing L-215 (no duplicate), with current official privacy-policy caveats. Added L-217 curated GitHub free-ai discovery resource; OmniRoute recognized as existing L-215 duplicate. Added focused entries for Manus, Easy-Peasy, Genspark, OpenClaw, BetterClaw and WRITER; CREAO app remains login-gated and was not treated as a verified working demo. Added L-224 six net-new repos from Simon Høiberg; Hallmark existed at L-130 and was cross-referenced there. Added L-225 OpenMausBot video/repo as candidate with explicit full-host-access and expired-promotion cautions. Added L-226 Greg Isenberg/Elie Steinbock open-source business interview: monetization framework, license and self-hosting cautions, and unverified revenue/forecast claims; video metadata is future-dated versus update. Added L-227 WsCube Tech AI SEO course with Google Search Central guidance and caveats: rank guarantees unsubstantiated; paid mentorship promotion distinguished; lesson captions not accessible in extraction. Duplicate dbcdLLIOmeA re-shared; kept existing L-227 (no duplicate). Added L-228 Shabbir Noor Nod-to-JARVIS demonstration, cross-checked official n8n Nod repository; prompt form is email opt-in and not accessed; costs, permissions, and date caveats recorded. Added L-229 curated design-skill toolkit after checking GoFreeAlts and primary GitHub repos: social posts (MIT, fresh repo), Amazon listing visuals (license unconfirmed), print-ready prepress (MIT), official Canva skills (Apache-2.0; Canva access required), and Anthropic frontend design. Practical boundaries and non-execution noted. Added L-230 after checking PSD/AI source generation skills: MIT format-skill (PSD/AI but rasterized PSD text and Adobe metadata limits), MIT Illustrator Design DNA (MCP drives installed Illustrator and creates editable Bezier paths; review required), and MIT Codex PSD skill (pixel layers; not CMYK/vector/masks). Reorganized L-229/L-230 into dedicated clickable Design Skills shelf and separate skill records L-231–L-238 so users can open each individual repo; no repeated collection cards.",
-      "items": 128,
-      "files": 303,
+      "note": "Yeh chat mein bheje gaye reels, videos aur posts ke links hain, Drive folder nahi. Zyada tar tools khud test nahi kiye gaye. Posts ke pure prompts notes/Prompts_pure_text.md mein hain. Doosron ki videos kaat kar post karne aur free movie sites mein copyright ka masla ho sakta hai. Added 3 verified startup-discovery sites from the Mehak Suri Facebook Reel: BetaList, TrustMRR, and Product Hunt. Caption promises five, but only these three could be identified; two remain unverified and were not guessed. Added the Facebook short-story/digital-product post as L-207 with verified Gumroad, Claude, and Grok links; ambiguous Muse and the unprovided comment-database link are held out. Added L-208 Inkling 2 Mini and L-209 LM Studio Bionic from user-shared YouTube video; official model, runtime, and app destinations checked. Noted video metadata’s future upload date and marked “free/unlimited/equivalent to Claude” as claims requiring caveats. Added L-210: practical reusable AI Skills workflow from Beyond Tahir’s video, cross-checked against Anthropic’s official Skills guide and the open Agent Skills standard; claims about earning/app-building are not treated as guarantees. Added L-211: six practical AI work habits and the two explicitly recommended interviews from latest Vaibhav Sisinty video; WhatsApp community link is creator-provided, access not tested. Video metadata date appears future relative to this update; “100x” phrasing marked promotional. Added L-212 with the 10 featured project categories and directly checked repo destinations/descriptions; Storytold was confirmed as an organization/collection. Safety, privacy, licensing, free-tier and source-date caveats noted. Added L-213 for named non-repository tools Monid and Zapier with official pages; video discusses VMs but names no specific VM product, so none guessed. Pricing, data quality, privacy and early-access caveats recorded. Deeply rechecked qM7dlXtgZwU with full auto-caption transcript (1,058 timed segments) after correction: Wispr Flow is indeed named at ~5:52 and ~8:34; OpenScribe is the repo; Parallels is the named VM at ~30:44; T3 Code/T3 Connect, Codex and Scarlet also discussed. Added L-214; linked/checked official/project destinations and noted privacy, alpha, license/ToS and price limits. Added L-215 after full transcript and three linked Drive guide reviews; captured 40+ directly linked tools/resources and flagged misleading/free-tier claims and a serious Telegram API-key exposure contradiction. Added L-216, a distinct usable creator-style video editing skill from a separate channel video; its entire linked skill file was inspected. Added an independent Freebuff desktop walkthrough to existing L-215 (no duplicate), with current official privacy-policy caveats. Added L-217 curated GitHub free-ai discovery resource; OmniRoute recognized as existing L-215 duplicate. Added focused entries for Manus, Easy-Peasy, Genspark, OpenClaw, BetterClaw and WRITER; CREAO app remains login-gated and was not treated as a verified working demo. Added L-224 six net-new repos from Simon Høiberg; Hallmark existed at L-130 and was cross-referenced there. Added L-225 OpenMausBot video/repo as candidate with explicit full-host-access and expired-promotion cautions. Added L-226 Greg Isenberg/Elie Steinbock open-source business interview: monetization framework, license and self-hosting cautions, and unverified revenue/forecast claims; video metadata is future-dated versus update. Added L-227 WsCube Tech AI SEO course with Google Search Central guidance and caveats: rank guarantees unsubstantiated; paid mentorship promotion distinguished; lesson captions not accessible in extraction. Duplicate dbcdLLIOmeA re-shared; kept existing L-227 (no duplicate). Added L-228 Shabbir Noor Nod-to-JARVIS demonstration, cross-checked official n8n Nod repository; prompt form is email opt-in and not accessed; costs, permissions, and date caveats recorded. Added L-229 curated design-skill toolkit after checking GoFreeAlts and primary GitHub repos: social posts (MIT, fresh repo), Amazon listing visuals (license unconfirmed), print-ready prepress (MIT), official Canva skills (Apache-2.0; Canva access required), and Anthropic frontend design. Practical boundaries and non-execution noted. Added L-230 after checking PSD/AI source generation skills: MIT format-skill (PSD/AI but rasterized PSD text and Adobe metadata limits), MIT Illustrator Design DNA (MCP drives installed Illustrator and creates editable Bezier paths; review required), and MIT Codex PSD skill (pixel layers; not CMYK/vector/masks). Reorganized L-229/L-230 into dedicated clickable Design Skills shelf and separate skill records L-231–L-238 so users can open each individual repo; no repeated collection cards. Added L-247: Tech Leads Club Agent Skills collection, including selected planning/browser/design/security/cloud skills; checked README, security notes and license distinctions. Added source-attributed summaries and install-safety caveat; not presented as general AI-workflow platform.",
+      "items": 129,
+      "files": 309,
       "promo_hidden": 0,
       "size": 0
     },
@@ -1551,7 +1557,8 @@
           "url": "https://www.instagram.com/reel/DeihXkGDQV0/"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-080",
@@ -1579,7 +1586,8 @@
       ],
       "added": "2026-11-25",
       "note": "Video description mein creator apni site nafay3d.com se free skill download ka link deta hai, GitHub repository nahi. Direct ZIP download ko HTTP 200 se check kiya, 4.86 MB archive khol kar ZIP structure validate kiya; temporary copy foran delete kar di. Skill Claude Code/OpenCode mein local video cut karta hai aur motion graphics add karta hai. Main card direct ZIP download kholta hai; site aur original video alag links mein hain.",
-      "creator": "Nafay 3D"
+      "creator": "Nafay 3D",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-081",
@@ -1594,7 +1602,8 @@
           "url": "https://web.facebook.com/reel/1188568183496941"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-082",
@@ -1609,7 +1618,8 @@
           "url": "https://www.instagram.com/reel/DfuNHvloj0s/"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-083",
@@ -1624,7 +1634,8 @@
           "url": "https://web.facebook.com/reel/3026398757699142"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-084",
@@ -1639,7 +1650,8 @@
           "url": "https://web.facebook.com/reel/998269629214419"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-085",
@@ -1654,7 +1666,8 @@
           "url": "https://www.youtube.com/watch?v=-oA6oLxWpJg"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-086",
@@ -1669,7 +1682,8 @@
           "url": "https://web.facebook.com/reel/1503378331685926"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-087",
@@ -1684,7 +1698,8 @@
           "url": "https://web.facebook.com/reel/990060537481289"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-088",
@@ -1699,7 +1714,8 @@
           "url": "https://web.facebook.com/reel/972744675301516"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-089",
@@ -1714,7 +1730,8 @@
           "url": "https://web.facebook.com/reel/1429238082739770"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-090",
@@ -1729,7 +1746,8 @@
           "url": "https://web.facebook.com/reel/1425737625721606"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-091",
@@ -1947,7 +1965,8 @@
           "url": "https://www.facebook.com/100064008193882/posts/1586984093445182/"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-105",
@@ -2100,7 +2119,8 @@
           "url": "https://web.facebook.com/reel/1139574365698210"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-113",
@@ -2128,7 +2148,8 @@
       ],
       "added": "2026-11-25",
       "note": "45.8-second reel temporarily downloaded to /tmp only to inspect frames. GitHub URLs gosom/google-maps-scraper and Kappaemme-git/codex-first-customer-finder-skill were read directly from on-screen repository pages; both direct URLs were checked and responded successfully. Original reel says “unlimited leads”, an unverified promotional claim. Temporary video and extracted frames were deleted after review.",
-      "creator": "Ved Vijaywargiya"
+      "creator": "Ved Vijaywargiya",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-114",
@@ -2163,7 +2184,8 @@
           "url": "https://web.facebook.com/reel/947429134857901"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-116",
@@ -2213,7 +2235,8 @@
           "url": "https://web.facebook.com/reel/1107482711901672"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-119",
@@ -2258,7 +2281,8 @@
           "url": "https://web.facebook.com/reel/4594155837471712"
         }
       ],
-      "added": "2026-11-22"
+      "added": "2026-11-22",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-122",
@@ -2303,7 +2327,8 @@
           "url": "https://web.facebook.com/reel/1798286584850441"
         }
       ],
-      "added": "2026-11-22"
+      "added": "2026-11-22",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-125",
@@ -2333,7 +2358,8 @@
           "url": "https://web.facebook.com/reel/1148918857542189"
         }
       ],
-      "added": "2026-11-22"
+      "added": "2026-11-22",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-127",
@@ -2363,7 +2389,8 @@
           "url": "https://web.facebook.com/reel/1814996119821311"
         }
       ],
-      "added": "2026-11-22"
+      "added": "2026-11-22",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-129",
@@ -2378,7 +2405,8 @@
           "url": "https://web.facebook.com/reel/3397604647115633"
         }
       ],
-      "added": "2026-11-22"
+      "added": "2026-11-22",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-130",
@@ -2444,7 +2472,8 @@
           "url": "https://www.facebook.com/100063476663630/posts/1800299018762636/"
         }
       ],
-      "added": "2026-11-22"
+      "added": "2026-11-22",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-133",
@@ -2459,7 +2488,8 @@
           "url": "https://web.facebook.com/reel/4554585268114275"
         }
       ],
-      "added": "2026-11-22"
+      "added": "2026-11-22",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-134",
@@ -2479,7 +2509,8 @@
           "url": "https://web.facebook.com/reel/2333487610746763"
         }
       ],
-      "added": "2026-11-22"
+      "added": "2026-11-22",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-135",
@@ -2509,7 +2540,8 @@
           "url": "https://vidoveo.com/"
         }
       ],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-137",
@@ -2524,7 +2556,8 @@
           "url": "https://www.jetpacglobal.com/eterna"
         }
       ],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-138",
@@ -2539,7 +2572,8 @@
           "url": "https://cloud.google.com/gcp"
         }
       ],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-139",
@@ -2554,7 +2588,8 @@
           "url": "https://www.checkdomain.de/"
         }
       ],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-140",
@@ -2569,7 +2604,8 @@
           "url": "https://www.heygen.com/blog/heygen-voice-turbo"
         }
       ],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-141",
@@ -2584,7 +2620,8 @@
           "url": "https://exa.ai/"
         }
       ],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-142",
@@ -3202,7 +3239,8 @@
       ],
       "added": "2026-11-24",
       "note": "Reel metadata: Abhilash Mc Zane; 41 sec. Creator calls NetMirror “Netflix ka baap” and demonstrates movie/series pages, playback/source settings and Indian-language selection. Speech transcription says quality/no ads, multiple servers/languages. Screen shows NetMirror browser tab. Fact-check: it is not Netflix; its own materials disclaim affiliation and third-party sources. No-ad/free claim not reliable across mirrors/versions; subscription/credits/free allowance may vary. Copyright/licensing of streams is not verified; security/privacy risk. Do not enter Netflix credentials, OTP/payment details or sideload an unknown APK.",
-      "creator": "Abhilash Mc Zane"
+      "creator": "Abhilash Mc Zane",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-174",
@@ -3223,7 +3261,8 @@
         }
       ],
       "added": "2026-11-24",
-      "note": "Reel title/voice claims a Chinese GitHub repo can clone any internet video frame-by-frame. Likely repo match: JuneYaooo/rea-video. Repository describes reverse-engineering shots, captions, editing/audio and producing a remake plan/prompts; it is not a proven one-click exact video cloner. Some vision/model calls may require an API/model. Respect source video copyrights."
+      "note": "Reel title/voice claims a Chinese GitHub repo can clone any internet video frame-by-frame. Likely repo match: JuneYaooo/rea-video. Repository describes reverse-engineering shots, captions, editing/audio and producing a remake plan/prompts; it is not a proven one-click exact video cloner. Some vision/model calls may require an API/model. Respect source video copyrights.",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-175",
@@ -3244,7 +3283,8 @@
         }
       ],
       "added": "2026-11-24",
-      "note": "26 sec; metadata/caption names Seedance 2.5, Wan 3.0, MiniMax H3, Nano Banana 2, GPT Image 2, Suno and ElevenLabs. Speech identifies Flova AI. Flova’s official site describes an all-in-one AI video agent with models, skills, storyboarding/editing; pricing page lists paid subscriptions and credit-based generation, with limited/free allowances/promos. So not a “completely free” model suite; exact model/credit availability changes."
+      "note": "26 sec; metadata/caption names Seedance 2.5, Wan 3.0, MiniMax H3, Nano Banana 2, GPT Image 2, Suno and ElevenLabs. Speech identifies Flova AI. Flova’s official site describes an all-in-one AI video agent with models, skills, storyboarding/editing; pricing page lists paid subscriptions and credit-based generation, with limited/free allowances/promos. So not a “completely free” model suite; exact model/credit availability changes.",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-176",
@@ -3265,7 +3305,8 @@
         }
       ],
       "added": "2026-11-24",
-      "note": "44 sec. Caption gives repo github.com/phone-harness/phone-harness. Core claim is real: agent can read screen and tap/type/scroll. Caveats from repo docs: Android needs adb + USB/Wi-Fi debugging; iPhone uses Mac iPhone Mirroring with permissions; cloud phones are optional and may cost. It does not jailbreak phones. “Automatically read notifications” is not established by the demo/repo description; screen/OCR limits apply. Review access before letting an agent operate a personal phone."
+      "note": "44 sec. Caption gives repo github.com/phone-harness/phone-harness. Core claim is real: agent can read screen and tap/type/scroll. Caveats from repo docs: Android needs adb + USB/Wi-Fi debugging; iPhone uses Mac iPhone Mirroring with permissions; cloud phones are optional and may cost. It does not jailbreak phones. “Automatically read notifications” is not established by the demo/repo description; screen/OCR limits apply. Review access before letting an agent operate a personal phone.",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-177",
@@ -3286,7 +3327,8 @@
         }
       ],
       "added": "2026-11-24",
-      "note": "114 sec; UrduAi claims free/offline voice typing for Mac/Windows, local after model download, works in other apps and supports Urdu through Whisper. Hex repo describes local dictation for desktop and multiple speech models. Offline after model download is broadly consistent. Urdu availability/accuracy depends on selected model and may need manual setup; repo has an open request specifically asking for Urdu support. Caption says iPhone app is available, but the repo evidence we found shows iOS work/experimental status, not confirmed public release. Comment download link not available in the reel data."
+      "note": "114 sec; UrduAi claims free/offline voice typing for Mac/Windows, local after model download, works in other apps and supports Urdu through Whisper. Hex repo describes local dictation for desktop and multiple speech models. Offline after model download is broadly consistent. Urdu availability/accuracy depends on selected model and may need manual setup; repo has an open request specifically asking for Urdu support. Caption says iPhone app is available, but the repo evidence we found shows iOS work/experimental status, not confirmed public release. Comment download link not available in the reel data.",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-178",
@@ -3398,7 +3440,8 @@
       ],
       "added": "2026-11-24",
       "note": "22.9 sec reel ka metadata/audio check kiya. Nadeem Khan kehta hai skill coding agent se narrated documentary banati: script, voiceover, public-domain photos, Python/Skia se frames render. Repo (MIT) waqai code-rendered narrated documentary workflow/skill hai; yeh AI video generator nahi, aur “zero artifacts” marketing phrase hai—results assets, script, voice aur render par depend karte hain. Repo naya hai (few commits); install karne se pehle scripts aur TTS/image dependencies review karein.",
-      "creator": "Nadeem Khan"
+      "creator": "Nadeem Khan",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-184",
@@ -3420,7 +3463,8 @@
       ],
       "added": "2026-11-24",
       "note": "43.3 sec reel; metadata/caption and repo checked. go-bot is an open-source Go/Docker personal-agent app with Chromium browser automation, OfficeCLI Word/PowerPoint/Excel tools, memory, reminders and image-generation plugin. Important correction: “data/conversations entirely on your own machine” is too broad by default—the README asks for model-provider endpoint/API key; prompts may be sent to that provider. Web search and image generation also require configured providers/plugins. Requires Docker/Compose and provider credentials; 8 GB RAM PC may struggle with several containers. Repo is active/new; test cautiously and review permissions.",
-      "creator": "GithubSignals"
+      "creator": "GithubSignals",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-185",
@@ -3442,7 +3486,8 @@
       ],
       "added": "2026-11-24",
       "note": "44.3 sec reel says Lightpanda is 9x faster/16x lighter than Chrome, built in Zig, CDP-compatible with Playwright/Puppeteer. Upstream repo publishes a 933-page benchmark that reports roughly these ratios, so the claim has a stated benchmark basis—not a universal guarantee. It is a headless DOM/automation browser without graphical rendering; not a drop-in replacement for screenshot/visual testing, and compatibility should be tested on your sites. Repo is AGPL-3.0 and describes the project as an automation browser; review license and beta/maturity before commercial deployment.",
-      "creator": "Nadeem Khan"
+      "creator": "Nadeem Khan",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-186",
@@ -3528,7 +3573,8 @@
       ],
       "added": "2026-11-24",
       "note": "22.9 sec reel, caption/audio/repo checked. Creator says the agent creates a script, voice-over, public-domain photos and a narrated documentary film from code using Python + Skia; aimed at Claude Code/Codex and similar coding agents. Repo confirms an agent skill with chronology checks, TTS voice splitting, Wikimedia Commons images/licensing, captions and render workflow; it is not a one-click general AI video generator. “Zero video artifacts” is promotional, not guaranteed. Check image licences, TTS/provider costs and output before publishing. Repo: Moh4696/cinematic-skill.",
-      "creator": "Nadeem Khan"
+      "creator": "Nadeem Khan",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-191",
@@ -3550,7 +3596,8 @@
       ],
       "added": "2026-11-24",
       "note": "94.9 sec Hindi reel downloaded/transcribed; GitHub repo cross-checked. Reel demonstrates an independently made browser named Veil, Tor routing/relays, IP-location lookup, DuckDuckGo onion search and opening onion pages. Repo says it is an educational project, NOT security-audited; intended for macOS/Linux and depends on Tor. Do not use it where anonymity/safety matters—use official Tor Browser instead. Reel claim “Tor Browser is not anonymous” is too absolute: Tor Project says perfect anonymity is impossible, but Tor Browser has privacy protections and usage caveats. Creator’s claim that his laptop was compromised is unverified anecdote. Hidden Wiki/dark-web listings may expose users to scams, malware or illegal material; do not follow those links. Repo says MIT license; review code and platform requirements before use.",
-      "creator": "Yournishaant"
+      "creator": "Yournishaant",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-192",
@@ -3603,7 +3650,8 @@
       ],
       "added": "2026-11-24",
       "note": "13:11 Urdu/Hindi news roundup with chaptered demos: ChatGPT business claims/discovery, merchant product feeds, Sales plugin, GPT-6.2 Astra/Sol, Microsoft MAI Code 2, Gemini 4 Neon, then the same open-ended website prompt in three models and creator’s visual/model preference. Treat the final comparison as one creator’s demo, not a controlled benchmark. Fact-check caveats: OpenAI says Business Hub claims require verification and eligibility; claiming does not guarantee higher placement, and Business Agents are currently limited to eligible businesses in the US (expansion planned). Merchant page says ChatGPT shopping is currently live in the US; applicants may be waitlisted—so the reel’s “free signup and immediate product visibility in Pakistan” is not established. Official OpenAI model page confirms GPT-6.2 Astra/Sol but its listed Astra API prices are $8/$40 per million input/output tokens and Sol keeps GPT-6.1 Sol pricing, which does not match the reel’s spoken price figures. MAI Code 2 and Gemini 4 Neon have official product pages; check current plan/region access. Reel title calls model “Claude 5.2”; description/model identity in this one-prompt demo was not independently verified. Automated access to the Microsoft MAI Code 2 page returned HTTP 403 during the final link audit, so that direct link is omitted until it can be verified in a normal browser; this response alone does not prove the page is dead.",
-      "creator": "Beyond Tahir"
+      "creator": "Beyond Tahir",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-194",
@@ -3654,7 +3702,8 @@
       ],
       "added": "2026-11-24",
       "note": "Reel description says: theme and image prompts with ChatGPT, coloring pages with Gemini Nano Banana, clean/edit and cover in Canva, export PDF/Canva template, publish on Gumroad. Direct links to ChatGPT, Gemini and Gumroad returned HTTP 200. Canva is explicitly named, but its official site returned HTTP 403 to the automated checker, so no Canva link is included until it can be confirmed in a normal browser. Creator presents a workflow, not a guarantee of sales/income.",
-      "creator": "Esha Creates"
+      "creator": "Esha Creates",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-196",
@@ -3677,7 +3726,8 @@
       ],
       "added": "2026-11-24",
       "note": "Video describes Emergent as a tool that turns a plain-language idea into a website/product. Official site link returned HTTP 200. Reel’s acquisition/startup story and “one person, no funding” framing are creator claims; not independently validated and not an earnings promise.",
-      "creator": "Documentaries by Mangesh Shinde"
+      "creator": "Documentaries by Mangesh Shinde",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-197",
@@ -3700,7 +3750,8 @@
       ],
       "added": "2026-11-24",
       "note": "Reel is tagged #kreaaipartner and asks viewers to comment KREA for a guide; video shows AI video generation. Official Krea site returned HTTP 200. The “$3,250 client video for $4” is a promotional anecdote, not a typical/guaranteed result.",
-      "creator": "kentdoesai"
+      "creator": "kentdoesai",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-198",
@@ -3723,7 +3774,8 @@
       ],
       "added": "2026-11-24",
       "note": "Identified from the on-screen site UI and the #landingsitepartner tag. Creator demonstrates Maps research, Claude prompt-writing, then a plumber website in Landingsite.ai. Official site returned HTTP 200. Results, free-plan details and partner claims may change; verify current pricing/limits at the site.",
-      "creator": "Nick Sitebuilder"
+      "creator": "Nick Sitebuilder",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-199",
@@ -3751,7 +3803,8 @@
       ],
       "added": "2026-11-24",
       "note": "Identified directly from the video’s browser address bar as osirisai.live; the matching GitHub project says it aggregates public feeds (flights, satellites, ships, cameras, earthquakes, news). Both site and repository returned successful HTTP responses. Treat data as public-feed aggregation, not secret surveillance; coverage/accuracy can vary.",
-      "creator": "Matty McTech"
+      "creator": "Matty McTech",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-200",
@@ -3820,7 +3873,8 @@
       ],
       "added": "2026-11-24",
       "note": "Auto-captions render the name as “Maltigo”; interpreted as Maltego, the established OSINT platform, but the first website in this reel remains unidentified. Official Maltego site returned an HTTP range response. Use lawfully and only with authorization; do not use this to investigate or expose private individuals.",
-      "creator": "Techythem"
+      "creator": "Techythem",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-203",
@@ -3843,7 +3897,8 @@
       ],
       "added": "2026-11-24",
       "note": "The reel names SpiderFoot (“Spider food” in auto-captions). Canonical repository found at smicallef/spiderfoot and responded to an HTTP range request. The reel overstates capability by suggesting any phone number/Gmail produces a complete report; do not rely on that claim. Lawful, authorized OSINT only.",
-      "creator": "Techythem"
+      "creator": "Techythem",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-204",
@@ -3866,7 +3921,8 @@
       ],
       "added": "2026-11-24",
       "note": "Identified directly in the Reel as website #1; checked the live official site. BetaList lists newly featured/early-stage startups. Useful for startup discovery and inspiration, not proof of demand or revenue.",
-      "creator": "Mehak Suri AI & Marketing"
+      "creator": "Mehak Suri AI & Marketing",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-205",
@@ -3889,7 +3945,8 @@
       ],
       "added": "2026-11-24",
       "note": "Identified directly in the Reel as website #2 (the featured company shown is Stan); checked the live official site. TrustMRR presents startup revenue data and a marketplace. Treat displayed financial figures as platform-provided signals, not independently audited guarantees.",
-      "creator": "Mehak Suri AI & Marketing"
+      "creator": "Mehak Suri AI & Marketing",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-206",
@@ -3912,7 +3969,8 @@
       ],
       "added": "2026-11-24",
       "note": "Product Hunt is identifiable in the Reel's on-screen website footage; verified its official homepage. The caption promises five websites, but the remaining two names/links are not explicitly given in the caption and cannot be reliably identified from the Reel footage reviewed, so they are not guessed or added.",
-      "creator": "Mehak Suri AI & Marketing"
+      "creator": "Mehak Suri AI & Marketing",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-207",
@@ -3945,7 +4003,8 @@
       ],
       "added": "2026-11-24",
       "note": "Post proposes making short-story digital products with AI and selling through Gumroad. Its named AI options are Claude, Grok, and an ambiguous “Muse” (no specific product/link identifiable); only Claude and Grok linked. It also recommends creating at least 10 TikTok accounts. Do not treat earnings claims as proven; avoid coordinated/spam accounts, and validate one original product with a genuine account first. Post says an “agentic database” link is in comments, but the actual comment/link was not supplied or verified, so it is intentionally not added.",
-      "creator": "Facebook post; profile display name obfuscated in supplied text"
+      "creator": "Facebook post; profile display name obfuscated in supplied text",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-208",
@@ -3983,7 +4042,8 @@
       ],
       "added": "2026-11-24",
       "note": "Open-weight multimodal model from Thinking Machines; official release page says 26.4B total parameters, ~20GB checkpoint, and 32GB+ unified memory recommended for Apple Silicon; Ollama and supported runtimes are listed in the model card. Video’s “free/unlimited” phrasing needs context: local inference avoids per-token cloud charges after download, but hardware, storage, power and setup still cost. The creator compares a score with Claude; benchmark setups vary, so this is not a verified equivalence. YouTube metadata gives upload date Nov 30, 2026—future relative to this dashboard update (Nov 24), so that date is inconsistent and not relied on.",
-      "creator": "Vaibhav Sisinty"
+      "creator": "Vaibhav Sisinty",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-209",
@@ -4011,7 +4071,8 @@
       ],
       "added": "2026-11-24",
       "note": "Bionic is LM Studio’s separate agent app for local/open models and work with documents/code. Checked the official download and product pages. The video’s workflow recommends Bionic and Inkling 2 Mini with reasoning set to Low; official model release recommends 32GB+ Apple Silicon memory, and local-runtime support/features can change. Bionic also offers optional cloud models, so choose a local model if you want offline/local inference.",
-      "creator": "LM Studio; mentioned by Vaibhav Sisinty"
+      "creator": "LM Studio; mentioned by Vaibhav Sisinty",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-210",
@@ -4044,7 +4105,8 @@
       ],
       "added": "2026-11-24",
       "note": "Practical takeaway: for a task you repeat (e.g., drafting Upwork proposals, editing videos, or formatting reports), first do one real example with the AI and provide your own inputs, preferred steps, examples, and corrections. Review the result; refine until it matches your needs, then save the tested instructions, references, and any useful scripts as a named reusable Skill/workflow. Try it on another case and update it when your process changes. Avoid blindly copying generic prompts: tailor and verify the workflow. A Skill is reusable task expertise—not a promise of fully autonomous agents, guaranteed quality, or guaranteed income. Anthropic confirms Skills can be folders of instructions/resources/scripts; available features and plan requirements depend on the product.",
-      "creator": "Anthropic; explained with examples by Beyond Tahir"
+      "creator": "Anthropic; explained with examples by Beyond Tahir",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-211",
@@ -4077,7 +4139,8 @@
       ],
       "added": "2026-11-24",
       "note": "Practical habits summarized from the video: brief AI like a new colleague (goal, reason, what done looks like); when output misses, improve the original brief with missing constraints/examples; delegate a complete bounded task rather than ask isolated questions; provide reusable personal/work context once; set up a watcher for a recurring task and check its output; use AI to tackle useful work you keep postponing. Keep human review, privacy and approval boundaries—do not give an unattended watcher authority to send, spend, publish or change important things without safeguards. “100x” and top-1% framing are promotional, not a measured promise. Video cites an Anthropic analysis; its detailed figures should be checked against the primary report before treating them as general proof. Page metadata lists upload date Nov 27, 2026, which is later than this dashboard update (Nov 24), so date is flagged inconsistent. The two “watch next” interviews are listed as supporting resources; the WhatsApp community link is included as creator-provided only, not independently tested for access.",
-      "creator": "Vaibhav Sisinty"
+      "creator": "Vaibhav Sisinty",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-212",
@@ -4180,7 +4243,8 @@
       ],
       "added": "2026-11-24",
       "note": "Repository destinations were individually opened and the project/README descriptions checked. The video's first item, Storytold, is a GitHub organization/collection rather than one repo; linked representative repos are PhotoCraft, LightCraft, VectorCraft and FilmCraft, with DeckCraft/PdfCraft/DesignCraft discoverable in the org. All are open-source projects, but their maturity, hardware needs, licensing and readiness to replace professional Adobe/Office tools differ; no hands-on installation/test was performed. FreeLLMAPI depends on provider free quotas/terms and means sending prompts to third-party providers, so review privacy, credentials, rate limits and provider terms; do not assume unlimited/free/private. Use website cloning only for sites you own or have permission to reproduce. REA/REA Video are for analysis on authorized software/media. Camoufox is not an invitation to bypass website restrictions or anti-bot controls. Creator's repo resource page currently gates details behind email signup; repo names/URLs above came from the public video description and were cross-checked individually. Video page reports upload Nov 27, 2026, later than dashboard update Nov 24, so the date is inconsistent and not relied on.",
-      "creator": "The Next New Thing (Andrew Warner and Adam Brakhane)"
+      "creator": "The Next New Thing (Andrew Warner and Adam Brakhane)",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-213",
@@ -4228,7 +4292,8 @@
       ],
       "added": "2026-11-24",
       "note": "Monid is presented as a unified API/service for company research/enrichment, people/work-email lookup and creator/social-media data, usable through agents/API; its official pages show pay-per-call pricing and introductory credit, but prices, providers and accuracy can change. These are sensitive personal/business-data queries—follow privacy, consent, platform rules and data-provider terms. The example page itself displays conflicting/incomplete figures in places, so independently verify returned data and costs before relying on it. Zapier is the sponsor/automation platform; its official site describes Zaps and a newer AI/MCP workflow layer. The video mentions Next Gen Zaps; availability may be limited/early access and pricing/features can change. At 28:48–33:09 it discusses running agents on a separate computer/VM and connecting agents across machines, but no specific VM product/tool is named in the accessible description; therefore no VM software link is guessed or added.",
-      "creator": "Monid; Zapier (sponsor); discussed by The Next New Thing"
+      "creator": "Monid; Zapier (sponsor); discussed by The Next New Thing",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-214",
@@ -4291,7 +4356,8 @@
       ],
       "added": "2026-11-24",
       "note": "Deep recheck using the full public auto-caption transcript (1,058 timed segments, ~34:05), not just the description/chapter list. Correction: at ~5:52 the speaker explicitly says “Granola and Whisper Flow”; context, the product name and linked repo identify this as Wispr Flow. OpenScribe is specifically described as an open-source alternative to Granola and Wispr Flow, with Every App hosting; GitHub README says early alpha, needs an Every App Gateway/Cloudflare account and OpenAI API key, and says audio isn't stored (transcription uses OpenAI). At ~8:34 Wispr Flow is mentioned again in a software-copying discussion; the speakers themselves caution that copying can be illegal or violate terms of service—do not assume the cloned feature is lawful. At ~30:44 the specific VM product is Parallels Desktop on Mac; it isolates test apps and can be reset. Agent control across computers is discussed with T3 Code/T3 Connect; the agent names include Codex, Claude, and T3. Scarlet is Matthew Berman's beta/experimental AI video editor. Wispr Flow and Granola are comparison products, not the featured open-source repos. Video's upload metadata says Nov 27, 2026, future of the dashboard update date Nov 24, so date is inconsistent. Descriptions and the linked official/project pages were checked; none of these apps were installed or hands-on tested.",
-      "creator": "The Next New Thing; projects by Every App, Wispr AI, Granola, Parallels, T3 Tools, Forward Future"
+      "creator": "The Next New Thing; projects by Every App, Wispr AI, Granola, Parallels, T3 Tools, Forward Future",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-215",
@@ -4509,7 +4575,8 @@
       ],
       "added": "2026-11-24",
       "note": "Deep review completed in multiple passes: YouTube page metadata/description + yt-dlp metadata, full public auto-caption transcript downloaded (996 events, ~16:18), all three linked Google Drive Markdown files opened individually, and tool destinations cross-checked against official/project pages. Practical content: compares free/limited image and video tools; creates cafe site with Google Antigravity/AI Studio/Design Arena/OpenDesign, deploys to Cloudflare Pages; then proposes Oracle Always Free VM + Hermes Agent + OpenRouter + Telegram as a persistent web-maintenance bot. Claims like “all paid AI free”, unlimited use, 1.6B tokens/month and Rs 0 are promotional shorthand: services are free tiers, ad-funded products, account/plan eligibility, trial/credits, quotas, provider availability, capacity and terms—not equivalent to guaranteed paid-plan access. Video itself admits Flow account switching and Oracle Ampere capacity failure; do not evade service quotas by cycling accounts. Jio/Google AI Pro 18-month offer is mentioned, but eligibility/current availability needs checking in MyJio; direct Jio page supplied in description returned 404 at time checked. Important security warning: the AI-employee guide contradicts itself—it says never place keys in chats, but later instructs sending a Cloudflare API token/account ID and provider keys via Telegram to the agent. Do NOT paste secrets into Telegram or agent chats. Use limited-scope/revocable secrets stored server-side, restrict inbound network/firewall and SSH access, set OpenRouter spend limits, allowlist the Telegram owner ID, require human approval for publishing/changes, and test on disposable site/data. Oracle official FAQ says only one free account per person, temporary card authorization holds may occur, Always Free has limits and support/capacity constraints; video falls back to a 1GB VM plus swap, not the advertised 12GB. OpenRouter free variants have provider-specific limits, not unlimited. Arena's official landing warns prompts may be shared with providers or made public; never submit sensitive info. Ideogram public-output warning appears in video and avoid uploading private photos. Website prompt and Cloudflare guide contain useful responsive testing and deployment safety rules; review before using. Video metadata shows upload date Nov 28, 2026, later than this dashboard update Nov 24, so date is inconsistent and not relied on. Meta AI page fetch returned 403; Jio's linked offer page returned 404. No installations, account signups or live deploys were performed. Description-only items now also recorded: creator Instagram stories link and Amazon affiliate disclosure/link; the description’s final 16:16 “Surprise” timestamp and subscribe prompt are promotional/teaser material, not a separate tool or downloadable resource. Creator says affiliate purchases support the channel without changing the buyer price; destinations/products behind the shortlink were not separately evaluated as recommendations. Re-opened the AI employee Drive guide at full text: useful enough to retain as a highlighted setup resource, not as a turnkey recipe. It lays out prerequisites and ordered Oracle/Hermes/OpenRouter/Telegram/Cloudflare steps, including an owner-ID allowlist, key revocation, zero-credit limit, region choice and low-memory swap troubleshooting. It additionally recommends @userinfobot for Telegram ID lookup. Major flaw: its Part 6 asks the user to paste a Cloudflare API token into Telegram, directly contradicting its own safety checklist; do not follow this. Store credentials on the VM through a secure local method; prefer human-reviewed deployment and keep bot allowlisted. Follow-up source: Nick Saraev video “I Found a Way To Use AI Agents Like Codex Completely For FREE” (2026-09-15, 09:41) demos Freebuff desktop signup, changing daily Freebucks/model rates, building a basic site and stick-figure game, task/agent interface, mobile mirroring and ads. This is an independent demonstration by the creator (he says no sponsorship), not an audit or endorsement; his model names/benchmarks/hour rates and “free” comparison are video-era claims and can change. Current Freebuff product page calls the agent ad-funded, offers desktop (Mac/Windows/Linux), CLI/npm, mobile and browser/cloud access, but “$0 forever/unlimited” is marketing: the shown allowance is daily and depends on model cost/rate, refill timing and availability. The software calls cloud model providers; it is not local/private inference. Freebuff official privacy policy (https://freebuff.com/privacy-policy) states prompts, messages, code and project data may be processed by the service/model providers and used to personalize/measure ads; it may automatically inspect project/config files for interest profiles. Do not use it with secrets, client/private repo, personal data or regulated material absent policy approval; use a throwaway/open-source project, review any model-specific training notice, examine diffs/commands and keep backups. Current Terms/policy and account/region eligibility take precedence over the 2026 video. A commenter alleges VPN bypass could reduce daily availability; comments also speculate about local GPU/proxy activity, but these are unverified user claims, not established facts. Avoid bypassing geo/usage restrictions. Download only from the official Freebuff site, not an unverified file as shown in video.",
-      "creator": "Luv Sankhla"
+      "creator": "Luv Sankhla",
+      "free_status": "not_verified_for_current_permanent_free_use"
     },
     {
       "id": "L-216",
@@ -4925,9 +4992,9 @@
     {
       "id": "L-232",
       "title": "Amazon Image & Product Video Design",
-      "category": "Design Skills",
+      "category": "Amazon & E-commerce Skills",
       "source": "S3",
-      "section": "Design Agent Skill",
+      "section": "Amazon Images & Creative",
       "kind": "Skill",
       "creator": "misty1999sd",
       "files": [
@@ -5047,6 +5114,193 @@
       ],
       "added": "2026-11-24",
       "note": "MIT. Builds layered PSDs from separately generated visuals and exact copy, with preview/structure checks. Text entries are raster layers, not Type layers; its limited PSD writer does not create vector shapes, masks, Smart Objects or CMYK. For single-page social graphics/posters; not a full Photoshop automation replacement. This skill was inspected, not installed or executed. Skill availability in this chat is not implied."
+    },
+    {
+      "id": "L-239",
+      "title": "Nexscope eCommerce Skills — multi-marketplace seller skills",
+      "category": "Amazon & E-commerce Skills",
+      "source": "S3",
+      "section": "Multi-store skills",
+      "kind": "Skill",
+      "creator": "Nexscope",
+      "files": [
+        {
+          "kind": "GitHub skill/repository",
+          "url": "https://github.com/nexscope-ai/eCommerce-Skills",
+          "label": "MIT. Broad agent-skill collection for Amazon, Shopify, eBay, Etsy, TikTok Shop and Walmart; research, marketing, pricing and seller workflows. Skills by themselves do not access live store data; live MCP/API tools may have separate access or credit requirements."
+        }
+      ],
+      "added": "2026-11-24",
+      "note": "Best general multi-store starter. Useful for cross-platform research and seller workflows; check each individual skill and current marketplace policy before relying on it. Not installed or tested here."
+    },
+    {
+      "id": "L-240",
+      "title": "Nexscope Amazon Skills — Amazon specialist pack",
+      "category": "Amazon & E-commerce Skills",
+      "source": "S3",
+      "section": "Amazon listing, research & operations",
+      "kind": "Skill",
+      "creator": "Nexscope",
+      "files": [
+        {
+          "kind": "GitHub skill/repository",
+          "url": "https://github.com/nexscope-ai/Amazon-Skills",
+          "label": "MIT. Amazon-focused pack: competitor analysis, keyword research, listing optimization, image planning, FBA preparation, global selling and ad skills. Repository says the skills alone do not access live marketplace data; live research may need compatible MCP/API."
+        }
+      ],
+      "added": "2026-11-24",
+      "note": "Strongest single Amazon-focused pack found for the user’s launch task. README marks listing optimization available/production-ready while some specialist skills are beta; verify skill status and policies. Not installed or tested here."
+    },
+    {
+      "id": "L-241",
+      "title": "Amazon Marketing Skill — listing, keywords & A+ briefs",
+      "category": "Amazon & E-commerce Skills",
+      "source": "S3",
+      "section": "Amazon listing and content workflow",
+      "kind": "Skill",
+      "creator": "brianmoney",
+      "files": [
+        {
+          "kind": "GitHub skill/repository",
+          "url": "https://github.com/brianmoney/amazon-marketing-skill",
+          "label": "Standalone skill suite for listing copy, keyword maps, competitor teardowns, audits/scoring, A+ content and product onboarding using ASIN/SKU context. README says Amazon policy content was verified through April 2026."
+        }
+      ],
+      "added": "2026-11-24",
+      "note": "Useful structured workflow and product-context files; policy notes may age, so re-check current Seller Central requirements. Small repo/history compared with larger packs; not installed or tested."
+    },
+    {
+      "id": "L-242",
+      "title": "InsightfulPipe eCommerce Skills — store operations & reports",
+      "category": "Amazon & E-commerce Skills",
+      "source": "S3",
+      "section": "Marketplace/store operations",
+      "kind": "Skill",
+      "creator": "Insightful-Pipe",
+      "files": [
+        {
+          "kind": "GitHub skill/repository",
+          "url": "https://github.com/Insightful-Pipe/ecommerce-skills",
+          "label": "23 Claude-oriented skills including store reporting, promotions, AOV, inventory, returns, ad analysis, marketplace expansion, Etsy and TikTok Shop. Some work from pasted exports; live account reads require their MCP."
+        }
+      ],
+      "added": "2026-11-24",
+      "note": "Good adjacent VA operations toolbox, but not a universal Amazon-first package; check exact supported platform and MCP dependencies per skill. Not installed or tested."
+    },
+    {
+      "id": "L-243",
+      "title": "DataForSEO Claude Skills — Amazon competitor auditor",
+      "category": "Amazon & E-commerce Skills",
+      "source": "S3",
+      "section": "Amazon market/competitor discovery",
+      "kind": "Skill",
+      "creator": "DataForSEO",
+      "files": [
+        {
+          "kind": "GitHub skill/repository",
+          "url": "https://github.com/dataforseo/claude-skills",
+          "label": "Amazon competitor audit and pricing workflows; can search top organic competitors and compare price, rating, review count and demand signals. Requires connected DataForSEO MCP; API calls may incur costs."
+        }
+      ],
+      "added": "2026-11-24",
+      "note": "Useful for finding/shortlisting market competitors when MCP is actually connected. It does not by itself create the final brand identity or product image set. Not installed or tested."
+    },
+    {
+      "id": "L-244",
+      "title": "TrackIQ Amazon Competitor Teardown",
+      "category": "Amazon & E-commerce Skills",
+      "source": "S3",
+      "section": "Competitor listing comparison",
+      "kind": "Skill",
+      "creator": "TrackIQ-HQ",
+      "files": [
+        {
+          "kind": "GitHub skill/repository",
+          "url": "https://github.com/TrackIQ-HQ/trackiq-amazon-competitor-teardown",
+          "label": "Compares a target Amazon listing against competitors on page content, images, bullets, prices, coupons, ratings/reviews and rank. README requires TrackIQ MCP and Oxylabs scraping for public page data; paid access/credits apply."
+        }
+      ],
+      "added": "2026-11-24",
+      "note": "Potentially strong focused teardown, but not free-and-self-contained; confirm current pricing, data fields and account permissions before use. Not installed or tested."
+    },
+    {
+      "id": "L-245",
+      "title": "Nexscope eCommerce Research Skills — API-powered marketplace research",
+      "category": "Amazon & E-commerce Skills",
+      "source": "S3",
+      "section": "Cross-marketplace product/keyword research",
+      "kind": "Skill",
+      "creator": "Nexscope",
+      "files": [
+        {
+          "kind": "GitHub skill/repository",
+          "url": "https://github.com/nexscope-ai/nexscope-ecommerce-skills",
+          "label": "Large API-backed marketplace research collection with Amazon and other platforms; product discovery, keywords, trends, sourcing and competitor research. Repository documentation says most API skills require Nexscope proxy/API credentials and may consume credits; license is proprietary."
+        }
+      ],
+      "added": "2026-11-24",
+      "note": "More live-research breadth than a plain instruction pack, but API key, credits and proprietary terms make it a separate decision. Check costs and marketplace coverage before running. Not installed or tested."
+    },
+    {
+      "id": "L-246",
+      "title": "SeaLeap eCommerce Skills — five-platform operations library",
+      "category": "Amazon & E-commerce Skills",
+      "source": "S3",
+      "section": "Adjacent multi-store operations (Amazon not included)",
+      "kind": "Skill",
+      "creator": "SeaLeap / xjli360",
+      "files": [
+        {
+          "kind": "GitHub skill/repository",
+          "url": "https://github.com/xjli360/sealeap-ecommerce-skills",
+          "label": "MIT-licensed workflows for Shopify, Etsy, eBay, TikTok Shop and Walmart: product research, operations, advertising and evidence-based checklists."
+        }
+      ],
+      "added": "2026-11-24",
+      "note": "Included for multi-store comparison only: its listed five-platform scope does NOT include Amazon, so it is not the Amazon skill to choose for this launch. Repo documentation states the skill pack is independently maintained and not platform-endorsed. Not installed or tested."
+    },
+    {
+      "id": "L-247",
+      "title": "Tech Leads Club Agent Skills — secure coding-agent skill catalog",
+      "category": "Automation & Agent Templates",
+      "source": "S3",
+      "section": "AI agent skills: planning, browser testing, design, security + cloud",
+      "section_url": "https://github.com/tech-leads-club/agent-skills",
+      "kind": "Skill",
+      "note": "Open-source CLI/catalog for adding reusable skills to coding agents (e.g. Cursor, Claude Code, Copilot and others). Useful highlights: tlc-spec-driven (feature planning), playwright-skill (browser testing), figma (design-to-code), security-best-practices (security review), aws-advisor (AWS guidance). The repo describes CI/static checks, Snyk Agent Scan, lockfiles/content hashes and an audit log; these are maintainer claims, not a guarantee that every skill is safe or correct. Skills can influence/run agent workflows: inspect the exact skill, source, permissions and license before installing; never give it secrets or unrestricted access. Repo states its source code is MIT, maintainer-authored skill files CC-BY-4.0 with attribution, and third-party skills retain their own licenses—check each file before reuse. Not a general non-coding AI task planner; aimed mainly at developer agents.",
+      "files": [
+        {
+          "kind": "Web page",
+          "url": "https://github.com/tech-leads-club/agent-skills",
+          "label": "Catalog, install instructions, supported agents, security and licensing"
+        },
+        {
+          "kind": "Web page",
+          "url": "https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-spec-driven",
+          "label": "Feature planning: specify → design → tasks → implement"
+        },
+        {
+          "kind": "Web page",
+          "url": "https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(web-automation)/playwright-skill",
+          "label": "Browser automation and testing"
+        },
+        {
+          "kind": "Web page",
+          "url": "https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(design)/figma",
+          "label": "Figma design-to-code"
+        },
+        {
+          "kind": "Web page",
+          "url": "https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(security)/security-best-practices",
+          "label": "Security review and secure-by-default advice"
+        },
+        {
+          "kind": "Web page",
+          "url": "https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(cloud)/aws-advisor",
+          "label": "AWS architecture/security guidance"
+        }
+      ],
+      "added": "2026-11-24"
     }
   ],
   "done": [],
